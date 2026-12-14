@@ -55,10 +55,10 @@ print(it_department_employees)
 it_department_high_salary <- it_department_employees[
     it_department_employees$salary > 20000, ]
 cat("\n Employees working in the IT Department whose salary is greater than
-20 00 0:\n\n")
+20000:\n\n")
 print(it_department_high_salary)
 
 write.csv(it_department_high_salary,
           "output.csv", row.names = FALSE)
-cat(" \n\n Em ploye es w orking in the IT D epartm e nt w hose salary is g re ater than 20 00 0
-de tails(d ata) sav ed to o utp ut.csv \n")
+cat(" \n\n Employees working in the IT Department whose salary is greater than 20000
+details(data) saved to output.csv \n")
