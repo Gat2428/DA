@@ -44,17 +44,17 @@ cat("Maximum salary:", max_salary, "\n")
 
 employee_with_max_salary <- employee_data[
     employee_data$salary == max_salary, ]
-cat("De tails of e m p lo yee with m ax im um salary:\n\n")
+cat("Details of employee with maximum salary:\n\n")
 print(employee_with_max_salary)
 
 it_department_employees <- employee_data[
     employee_data$dept == "IT", ]
-cat("\n E m p loye es w orking in the IT De partm e nt:\n\n")
+cat("\n Employees working in the IT Department:\n\n")
 print(it_department_employees)
 
 it_department_high_salary <- it_department_employees[
     it_department_employees$salary > 20000, ]
-cat("\n E m p loye es w orking in the IT De partm e nt w hose salary is gre ate r than
+cat("\n Employees working in the IT Department whose salary is greater than
 20 00 0:\n\n")
 print(it_department_high_salary)
 
